@@ -1,3 +1,7 @@
+termux-setup-storage
+pkg update && pkg upgrade -y
+pkg install wget -y
+
 ---
 manufacturer:
     - general
